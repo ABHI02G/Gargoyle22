@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+app=/opt/ssh-brute-force-detector/.venv/bin/python
+config=/etc/ssh-brute-force-detector/config.toml
+cd /
+case "${1:-}" in
+ startup|stop|service-status)
+    exec sudo -- "$app" -I -m ssh_brute_force_detector.service "$@" ;;
+esac
+if [ "$#" -eq 0 ]; then set -- ui; fi
+exec sudo -u sshguard -- sh -c 'cd /var/lib/ssh-brute-force-detector && exec /opt/ssh-brute-force-detector/.venv/bin/python -I -m ssh_brute_force_detector --config /etc/ssh-brute-force-detector/config.toml "$@"' gargoyle22 "$@"

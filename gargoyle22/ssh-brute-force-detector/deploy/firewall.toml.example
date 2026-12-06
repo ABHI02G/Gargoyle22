@@ -1,0 +1,7 @@
+# Install root:root mode 0600 at /etc/ssh-brute-force-detector/firewall.toml.
+# Add your ACTUAL management IP/CIDR here before enabling enforcement.
+# Only loopback is included initially; the helper refuses bans until you add
+# an explicit non-loopback management exemption. Keep the app allowlist in sync.
+ports = [22]
+allowlist = ["127.0.0.0/8", "::1/128"]
+max_ban_seconds = 86400

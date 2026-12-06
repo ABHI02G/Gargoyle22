@@ -1,0 +1,29 @@
+# All relative paths resolve against this configuration file's directory.
+# The CLI starts in dry-run mode. Only `monitor --enforce` changes the firewall.
+
+[monitor]
+# Choose exactly one source: "file" or "journal".
+source = "file"
+path = "/var/log/auth.log"
+journal_unit = "ssh.service"
+database = "../state/detector.sqlite3"
+# Timezone of traditional logs whose timestamps do not include an offset.
+timezone = "UTC"
+poll_seconds = 1.0
+# Start at the end on first launch; saved checkpoints take precedence later.
+from_start = false
+
+[detection]
+threshold = 5
+window_seconds = 600
+ban_seconds = 600
+# Add the actual administration IP/CIDR before trying enforcement.
+# The privileged helper has its own independent allowlist.
+allowlist = ["127.0.0.0/8", "::1/128"]
+retention_days = 7
+max_events = 100000
+max_bans = 10000
+max_future_skew_seconds = 30
+
+[firewall]
+helper_path = "/opt/ssh-brute-force-detector/.venv/bin/ssh-guard-firewall"

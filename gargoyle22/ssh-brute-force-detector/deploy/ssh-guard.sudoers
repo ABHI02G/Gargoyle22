@@ -1,0 +1,4 @@
+# Validate with visudo -cf before installing root:root mode 0440.
+# Every directory, interpreter, package and entry point must be root-owned
+# and not writable by sshguard. The empty argument list is deliberate.
+sshguard ALL=(root) NOPASSWD: /opt/ssh-brute-force-detector/.venv/bin/ssh-guard-firewall ""

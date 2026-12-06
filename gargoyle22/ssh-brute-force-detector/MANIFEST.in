@@ -1,0 +1,9 @@
+include README.md CHANGELOG.md
+recursive-include docs *.md *.png
+recursive-include examples *.toml *.log
+recursive-include deploy *.service *.sudoers *.example
+recursive-include tests *.py
+include start.sh
+
+include install.sh
+include deploy/install.py deploy/gargoyle22

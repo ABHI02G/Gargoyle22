@@ -1,0 +1,24 @@
+[Unit]
+Description=SSH Brute Force Detector (dry-run by default)
+After=network.target
+
+[Service]
+Type=simple
+User=sshguard
+Group=sshguard
+WorkingDirectory=/var/lib/ssh-brute-force-detector
+StateDirectory=ssh-brute-force-detector
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/opt/ssh-brute-force-detector/.venv/bin/ssh-guard --config /etc/ssh-brute-force-detector/config.toml monitor
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+# Do not set NoNewPrivileges=true: the tightly constrained sudo helper needs it off.
+# The root helper uses /run/ssh-guard-firewall.lock and nftables netlink access.
+
+[Install]
+WantedBy=multi-user.target
