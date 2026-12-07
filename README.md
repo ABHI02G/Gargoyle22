@@ -10,7 +10,6 @@
 ![Platform](https://img.shields.io/badge/Live_monitoring-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Interface](https://img.shields.io/badge/Interface-Terminal-5FD7D7?style=flat-square)
 ![Firewall](https://img.shields.io/badge/Firewall-nftables-AF87FF?style=flat-square)
-![Runtime](https://img.shields.io/badge/Python_runtime_dependencies-0-5FFF87?style=flat-square)
 
 [Quick start](#quick-start) · [Dashboard](#inside-the-dashboard) · [How it works](#how-it-works) · [Documentation](#documentation)
 
@@ -22,7 +21,9 @@ Gargoyle22 turns SSH authentication logs into an actionable view of login activi
 
 Start in **dry-run**, investigate through the dashboard, and enable blocking when your configuration is ready.
 
-![Gargoyle22 Overview with synthetic demonstration data](docs/previews/overview.png)
+## Gargoyle22 Overview with synthetic demonstration data:
+
+
 
 *Rendered Overview using synthetic lab data. Source counts summarize the loaded event sample; stored bans are not a live firewall probe.*
 
