@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🗿 Gargoyle22
+# Gargoyle22
 
 ### Watch the logs. Catch the pattern. Guard the gate.
 
