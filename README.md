@@ -22,6 +22,9 @@ Gargoyle22 turns SSH authentication logs into an actionable view of login activi
 Start in **dry-run**, investigate through the dashboard, and enable blocking when your configuration is ready.
 
 ## Gargoyle22 Overview with synthetic demonstration data:
+<img src="https://github.com/ABHI02G/Gargoyle22/blob/main/gargoyle22/ssh-brute-force-detector/docs/previews/control-center.png?raw=true">
+<img src="https://github.com/ABHI02G/Gargoyle22/blob/main/gargoyle22/ssh-brute-force-detector/docs/previews/overview.png?raw=true">
+<img src="https://github.com/ABHI02G/Gargoyle22/blob/main/gargoyle22/ssh-brute-force-detector/docs/previews/profile-form.png?raw=true">
 
 
 
